@@ -1,0 +1,79 @@
+# =====================
+# Python
+# =====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# 分发 / 打包
+dist/
+build/
+*.egg-info/
+*.egg
+*.whl
+
+# 单元测试 / 覆盖率
+.tox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.pytest_cache/
+.cache/
+
+# =====================
+# Jupyter Notebook
+# =====================
+.ipynb_checkpoints/
+*.ipynb
+
+# =====================
+# 输出 & 结果文件
+# =====================
+results/*.xlsx
+results/*.csv
+results/run_*
+outputs/
+# result2.xlsx
+# result3.xlsx
+
+# 图片输出
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+# 但保留题目 PDF，单独列出例外
+!A题.pdf
+
+# =====================
+# IDE / 编辑器
+# =====================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# =====================
+# 系统文件
+# =====================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =====================
+# 日志 & 临时文件
+# =====================
+*.log
+*.tmp
+*.bak
